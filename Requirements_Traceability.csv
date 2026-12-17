@@ -1,0 +1,11 @@
+ID,Requirement,Component,Verification
+BR-01,Six source datasets,Python generator,Counts and schema checks
+BR-02,Batch/source traceability,"S3, Bronze, audit tables",Inspect batch_id and source_file_name
+BR-03,Data quality and quarantine,PySpark Silver,Inject dirty rows and verify reason
+BR-04,Incremental idempotency,Delta MERGE,Replay same batch twice
+BR-05,Late-arriving events,Silver/Gold,Load historical event in later batch
+BR-06,Corrections,Delta MERGE/audit,Update existing business key
+BR-07,Business analytics,Warehouse/Power BI,KPI reconciliation
+BR-08,Reconciliation,Audit/SQL,Compare counts and financial totals
+BR-09,Monitoring,CloudWatch/Fabric,Force failure and inspect logs
+BR-10,Security,IAM/Fabric connections,Review permissions and secret handling
